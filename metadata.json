@@ -1,0 +1,6 @@
+{
+  "name": "Sable & Silence — Sahara Mysteries Documentary",
+  "description": "An interactive, narrated short documentary exploring six enduring mysteries of the Sahara Desert, featuring cinematic canvas playback, ambient desert soundscape, live script editing, and WebM video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
